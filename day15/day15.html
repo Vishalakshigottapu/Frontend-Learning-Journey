@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <title>Documnet</title>
+    <body>
+        <script>
+            let sum=(a,b)=>{
+                console.log('arrow func')
+                return a+b
+            }
+            console.log(sum(1,2))
+
+            let mul=a=>a*a 
+            console.log(mul(3))
+
+            let greet=function() {
+                return 'hello guest';
+            }
+                console.log(greet());
+
+                (function() {
+                    alert('welcome to the page')
+                })()
+            function addtocart(a){
+                console.log('products are added to the cart')
+                a(order)
+            }
+            function payment(b){
+                console.log('payment proccessed')
+                b()
+            }
+            function order(){
+                console.log('order placed')
+            }
+            addtocart(payment);
+
+            /*
+            function wakeup(a){
+                console.log('wakeup early in the mrng')
+                a(breakfast)
+            }
+            function meditation(b){
+                console.log('good for health')
+                b()
+            }
+            function breakfast(){
+                console.log('eat healty')
+            }
+            wakeup(meditation);
+            */
+
+            function outer(){
+                let c=0
+                console.log('outer function')
+                return function(){
+                    c++
+                    console.log(c)
+                    console.log('inner function')
+                }
+            }
+            //outer()() 
+            let a=outer()
+            a()//1 
+            a()//2
+        </script>
+    </body>
+</html>
