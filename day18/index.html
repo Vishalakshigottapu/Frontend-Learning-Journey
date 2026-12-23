@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /* let founder='sai saketh'
+        console.log(founder)
+        {
+            let trainer1='yogita praruvu'
+            const trainer2='sai teja'
+            console.log(founder)
+        }
+        // console.log(trainer1,trainer2)
+
+        function classroom(){
+            var std1='vishala'
+            let std2='sai'
+            const std3='siva'
+            console.log(founder)
+            console.log(std1,std2,std3)
+        }
+        classroom() 
+        let pfs6student='sarat'
+        localStorage.setItem('pfs6studnet',pfs6student)
+        
+        let data=localStorage.getItem('pfs6studnet')
+        console.log(data)
+        
+        
+        let pfs6students=[
+            {name: 'sarat',id:'07'},
+            {name: 'sai',id:'0066'},
+            {name: 'siva',id:'334'},
+        ]
+        localStorage.setItem('pfs6students',JSON.stringify(pfs6students))
+        
+        
+        let students=JSON.parse(localStorage.getItem('pfs6students'))
+        console.log(students)
+        
+        */
+
+        let arr=[1,2,3,4,5,6]
+        let newarr = arr.map((val,ind,ar)=>{
+         return val*val
+        })
+        console.log(newarr)
+
+
+        let filteredarray=newarr.filter((val,ind,ar)=>{
+            return val%2==0
+        })
+        console.log(filteredarray)
+        </script>
+</body>
+</html>
