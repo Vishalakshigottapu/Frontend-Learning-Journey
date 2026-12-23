@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <title>Documnet</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+        <style> 
+        header{
+            background: lightseagreen;
+            text-align:center;
+            padding:3%;
+            position:sticky;
+            top:0;
+            z-index:3;
+            
+        }
+        header>button{
+            padding:2%;
+            background: transparent;
+            border:2px solid black; 
+            margin:10px;
+            border-radius:8px;
+        }
+        article{
+            height:100vh;
+            background:url('https://learn.g2crowd.com/hubfs/iStock-987365514.jpg');
+            background-repeat:no-repeat;
+            background-size:100% 100%;
+        }
+        section{
+            text-align:center;
+            padding:2%;
+        }
+        section>div{
+            display:inline-block;
+            width:25%;
+            padding:2%;
+            margin:1%;
+            border:2px solid lightseagreen;
+        }
+        .icons{
+            position:fixed;
+            top:250px;
+            left:35px;
+        }
+        i{
+            font-size:2rem
+        }
+        section>div{
+            position:relative;
+        }
+        section i{
+            position:absolute;
+            right:0;
+            bottom:0;
+        }
+
+        </style>
+        <body>
+            <div class="icons">
+            <i class = "fa-brands fa-whatsapp"></i><br>
+            <i class = "fa-brands fa-instagram"></i>   <br>
+            <i class = "fa-brands fa-facebook"></i>
+        </div>
+            <header>
+                <button>Home</button>
+                <button>About</button>
+                <button>Services</button>
+            </header>
+            <article>
+            </article>
+            <section>
+                <div>
+                    <i class = "fa-brands fa-whatsapp"></i><br>
+                    <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbuh7gBR4hnAkOGMOTxXn9quHCIgwD9BsVjU_kWJUF4g&s=10" alt="" width="100"></div>
+                    <h1>Javascript</h1>
+                    <p> Deals with the dynamic nature</p>
+                    <button> view details</button>
+                </div>
+                <div>
+                    <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBMU6vN346pl1-jlx1v3d06CaxaRY7Kmm1pZ-uYt8PVQ&s=10" alt="" width="90"></div>
+                    <h1> React</h1>
+                    <p>Deals with single page application</p>
+                    <button> view details</button>
+                </div>
+                <div>
+                    <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStSmENzpcQRoTLPLG4O5Di7EtxffkymC79YHWE_zoAow&s" alt="" width="125"></div>
+                    <h1>Flask</h1>
+                    <p>Used to build api and logics</p>
+                    <button> view details</button>
+                </div>
+            </section>
+        </body>
+    
+</html>
