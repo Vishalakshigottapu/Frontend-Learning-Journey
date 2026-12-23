@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Document</title>
+    <style>
+        #container{
+            display:grid;
+            grid-template-columns: 1fr 1fr;
+            gap:20px;
+        }
+        #container>div{
+            background:seagreen;
+            color:white;
+            padding:3%
+        }
+    </style>
+    </head>
+    <boby>
+        <div id="container"></div>
+        <script>
+           /* let name=prompt('enter your name')
+            let marks=+prompt('enter your marks')
+            let grade=''
+            if(marks>70){
+                grade="A"
+            }else if(marks>35){
+                grade="B"
+            }else{
+                grade="F"
+            }
+            console.log(`hello ${name},based on your marks ${marks} your garde is ${grade}`)
+
+        let div=document.getElementById('container')
+            div.innerHTML='new content'
+            div.innerHTML='new text'
+            div.style.background='blue'
+            div.style.color='white'
+            div.innerHTML=`hello ${name},based on your marks ${marks} your garde is ${grade}`
+            
+           for(let i = 1;i<=10;i++){
+            console.log(i)
+           }
+
+           let j=11;
+           while(j<=20){
+            console.log(j)
+            j++
+           }
+
+           let k=21
+           do{
+            console.log(k)
+            k++
+           }while(k>30)
+
+           let str='hello world'
+           let arr=['html','css','js']
+           let obj={name:'vishala',age:22}
+           for(let i in str){
+            console.log(i)//indexes
+            console.log(str[i])//values
+           }
+
+           for(let i in arr){
+            console.log(i)//indexes
+            console.log(arr[i])//values
+           }
+           for(let i in obj){
+            console.log(i)//keys
+            console.log(obj[i])//values
+           }
+
+           for(let i of str){
+            console.log(i)
+           }
+           for(let i of arr){
+            console.log(i)
+           }
+            
+           while (true){
+            let inp = prompt('enter food items')
+            if (inp == 'done'){
+                console.log('order placed')
+                break;
+            }
+            console.log(inp)
+           }
+           
+           let data=[
+            {productid:243,status:'expried'},
+            {productid:2243,status:'expried'},
+            {productid:2443,status:'not expried'},
+            {productid:2433,status:'not expried'},
+            {productid:2463,status:'expried'},
+           ]
+           for(let i of data){
+            if(i.status=='expried')
+           {
+            continue
+           }
+           console.log(i)
+           }
+            */
+           let students =[
+            {name: 'vishala', marks:90},
+            {name: 'swapana', marks:80},
+            {name: 'kick', marks:70},
+            {name: 'vsk', marks:60},
+           ]
+           let container=document.getElementById('container')
+           for (let i of students){
+            let grade=''
+            if(i.marks>70){
+                grade="A"
+            }else if(i.marks>35){
+                grade="B"
+            }else{
+                grade="F"
+            }
+            let output=`
+            <div>
+            <h1>Name: ${i.name}</h1>
+            <p>marks:${i.marks}</p>
+            <p>grade:${grade}</p>
+            </div>
+            `
+            container.innerHTML+=output
+        }
+        </script>
+    </boby>
+</html>
